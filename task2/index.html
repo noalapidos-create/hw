@@ -1,0 +1,31 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title>Toggle Theme</title>
+    <style>
+        .light-theme {
+            background-color: white;
+            color: black;
+        }
+
+        .dark-theme {
+            background-color: black;
+            color: white;
+        }
+    </style>
+</head>
+<body class="light-theme">
+    <p>This is a sample paragraph.</p>
+    <button onClick="toggleTheme()">Toggle Theme</button>
+
+    <script>function toggleTheme() {
+            const element = document.body
+            if (element.classList.contains("light-theme")) {
+                element.classList.replace("light-theme", "dark-theme");
+            }
+            else {
+                element.classList.replace("dark-theme", "light-theme");
+            }
+        }</script>
+</body>
